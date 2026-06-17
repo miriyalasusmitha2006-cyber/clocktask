@@ -1,0 +1,19 @@
+#clock{
+    font-size: 50px;
+    text-align:center;
+    color:black;
+    margin-block: center;
+    background-color: aquamarine;
+    border-color:black;
+    border-radius: 2px;
+    border: 2px crimson;
+    position:center;
+    padding-block: initial;
+}
+body{
+    background-color: blueviolet;
+    align-items: center;
+    display:flex;
+    justify-content: center;
+    height: 100vh;
+}
